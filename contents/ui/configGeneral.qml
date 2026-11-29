@@ -3,12 +3,15 @@ import QtQuick.Layouts
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import org.kde.kcmutils as KCM
+import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasmoid
 
 import "../code/i18n.js" as I18n
 
 KCM.SimpleKCM {
     id: generalPage
+
+    readonly property bool isVerticalPanel: Plasmoid.formFactor === PlasmaCore.Types.Vertical
 
     property string cfg_language: "auto"
     property int cfg_refreshIntervalMinutes: 15
@@ -116,7 +119,7 @@ KCM.SimpleKCM {
 
         RowLayout {
             Kirigami.FormData.label: generalPage.tr("panelFontSize") + ":"
-            enabled: showTempCheck.checked
+            enabled: showTempCheck.checked && !generalPage.isVerticalPanel
             spacing: Kirigami.Units.smallSpacing
 
             QQC2.CheckBox {

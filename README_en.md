@@ -20,6 +20,7 @@ A modern weather widget for KDE Plasma 6 (no API key required, powered by [Open-
 - **Dynamic Taskbar Icon:**
   - Bundles colorful **Meteocons** SVG weather icons that automatically adapt to real-time weather conditions (clear, partly cloudy, overcast, fog, drizzle, heavy rain, snow, thunderstorms, etc.) and day/night cycles.
   - Option to show temperature with unit (`°C` / `°F`), customizable taskbar font family, size, and style; middle-click to refresh immediately.
+  - **Vertical Panel Support:** automatically stacks the weather icon and temperature vertically, auto-fitting font size to the panel width and disabling manual font size controls in settings.
 - **Configurable Units:**
   - Temperature: `°C`, `°F`
   - Wind speed: `km/h`, `m/s`, `mph`, `knots`

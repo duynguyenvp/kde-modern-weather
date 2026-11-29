@@ -20,6 +20,7 @@ Widget thời tiết hiện đại cho KDE Plasma 6 (không cần API key, sử 
 - **Icon taskbar động (Dynamic Taskbar Icon):**
   - Sử dụng bộ icon SVG màu **Meteocons** đóng gói sẵn, tự động thay đổi theo tình hình thời tiết thực tế (nắng, nhiều mây, âm u, sương mù, mưa phùn, mưa to, tuyết, dông bão...) và chu kỳ ngày/đêm.
   - Tùy chọn hiển thị nhiệt độ kèm đơn vị (`°C` / `°F`), tùy chỉnh phông chữ, cỡ chữ, kiểu chữ ngay trên taskbar; nhấn chuột giữa để làm mới nhanh.
+  - **Hỗ trợ thanh taskbar dọc (Vertical Panel):** tự động xếp dọc icon thời tiết và nhiệt độ, tự co cỡ chữ vừa chiều rộng panel và tự động khóa tùy chọn cỡ chữ trong cài đặt.
 - **Tùy chỉnh đơn vị hiển thị (Configurable Units):**
   - Nhiệt độ: `°C`, `°F`
   - Tốc độ gió: `km/h`, `m/s`, `mph`, `knots`
